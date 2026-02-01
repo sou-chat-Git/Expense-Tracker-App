@@ -1,1 +1,3 @@
 https://expense-tracker-app-bvbtdic6t8jfgj6xjywevu.streamlit.app/
+
+Expense Tracker App is an interactive web application built using Python, Pandas, and Streamlit to analyze personal expense data from CSV files, providing insights into monthly spending patterns through dynamic dashboards. The application performs category-wise, sub-category-wise, and payment-mode-wise analysis to identify top expense drivers, and includes a rule-based anomaly detection system that flags unusually high spending days to improve financial awareness and control. Designed with an intuitive UI and real-time filtering, this project demonstrates practical skills in data analysis, visualization, and business insight generation using Python-based tools.
